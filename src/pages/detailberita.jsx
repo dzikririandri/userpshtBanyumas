@@ -1,3 +1,4 @@
+
 import React, {useState, useEffect } from 'react';
 import { FaFacebook, FaTwitter, FaWhatsapp, FaLink } from 'react-icons/fa';
 import { useParams } from 'react-router-dom';
@@ -63,6 +64,21 @@ const getBeritaRandom = async () => {
     navigator.clipboard.writeText(shareUrl);
     alert('Link copied to clipboard!');
   };
+  function formatIsiBerita(teks) {
+    if (!teks) return "";
+  
+    // Pisahkan berdasarkan titik yang diikuti spasi (anggap akhir kalimat)
+    const kalimatArray = teks.split(/(?<=\.)\s+/);
+  
+    const paragrafArray = [];
+    for (let i = 0; i < kalimatArray.length; i += 3) {
+      // Gabungkan tiap 3 kalimat jadi satu paragraf
+      const paragraf = kalimatArray.slice(i, i + 3).join(" ");
+      paragrafArray.push(paragraf);
+    }
+  
+    return paragrafArray;
+  }
 
   // Sample related news data
   const relatedNews = [
@@ -122,9 +138,9 @@ const hashKategori = (str) => {
 
   return (
     <div>
-    <div className="container w-11/12 mx-auto my-8 px-4 py-8">
+    <div className="container w-11/12 mx-auto my-8 px-8 py-8">
       {/* Previous content remains the same */}
-      <div className="bg-white rounded-lg shadow-lg p-6 mb-8">
+      <div className="bg-white rounded-lg shadow-lg py-8 px-12 mb-8">
         <h1 className="text-3xl font-bold mb-4">{dataBerita ? dataBerita.judul : ''}</h1>
         
         <img 
@@ -134,8 +150,8 @@ const hashKategori = (str) => {
         />
 
         <div className="text-gray-600 mb-4">
-          <span className="mr-4">Published: {dataBerita ? formatDate( dataBerita.waktu ): ''}</span>
-          {/* <span>Author: John Doe</span> */}
+          <span className="mr-4">Dipublikasikan: {dataBerita ? formatDate( dataBerita.waktu ): ''}</span>
+          <span>Author: Admin</span>
         </div>
        <div>
   {dataBerita && dataBerita.kategori && (
@@ -146,9 +162,12 @@ const hashKategori = (str) => {
 </div>
 
 
-        <div className="prose max-w-none mb-8">
-          <p className='text-justify'>{ dataBerita ? dataBerita.isi_berita : '' }</p>
-        </div>
+<div className="prose max-w-none mb-8 text-justify">
+  {dataBerita.isi_berita &&
+    formatIsiBerita(dataBerita.isi_berita).map((paragraf, index) => (
+      <p key={index}>{paragraf}</p>
+    ))}
+</div>
 
         <div className="flex space-x-4 border-t pt-4">
           <button

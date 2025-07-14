@@ -74,7 +74,7 @@ console.log(selectedFile);
   console.log(response);
 
   Swal.fire({
-    title: "Pendaftaran Berhasil Dikirim!",
+    title: "Formulir Pendaftaran Berhasil Dikirim!",
     text: "Konfirmasi dikirimkan via WhatsApp.",
     icon: "success",
     confirmButtonText: "OK",
@@ -251,6 +251,9 @@ console.log(selectedFile);
                     onChange={handleChange}
                     placeholder="Pilih Lokasi Latihan"
                 />
+                <div className="mb-4">
+                    <label className="block text-gray-700 text-sm font-medium mb-1">Rekening BRI : 007701148300505 A/N PSHT CAB BANYUMAS </label>
+                    </div>
                 <div className="mb-4 flex flex-col item-center justify-center ">
                     <label className="block text-gray-700 text-sm font-medium mb-1">Upload Bukti Pembayaran :</label>
                     <input

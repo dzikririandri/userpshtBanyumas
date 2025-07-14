@@ -19,7 +19,7 @@ const TentangKami = () => {
       >
         <h1 className="text-4xl font-bold text-gray-800 mb-4">Tentang Kami</h1>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          PSHT Cabang Kabupaten Banyumas adalah organisasi yang berdedikasi untuk melestarikan dan memajukan budaya pencak silat.
+          PSHT Cabang Kabupaten Banyumas adalah sebuah organisasi pencak silat "Persaudaraan Setia Hati Terate Pusat Madiun" yang berdedikasi untuk melestarikan dan memajukan budaya pencak silat.
         </p>
       </motion.div>
 

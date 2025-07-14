@@ -33,7 +33,7 @@ const Pendaftaran = () => {
             <h3 className="text-xl font-semibold text-gray-700 mb-2">Persyaratan Dokumen:</h3>
             <ul className="list-disc pl-6 space-y-2">
               <li>Mengisi formulir Pendaftaran</li>
-              <li>Membayar Biaya Pendaftaran: Rp 150.000 yang dibayarkan ke Rekening A/N PSHT CAB BANYUMAS 0008273383638</li>
+              <li>Membayar Biaya Pendaftaran: Rp 150.000 yang dibayarkan ke Rekening BRI : 007701148300505 A/N PSHT CAB BANYUMAS </li>
             </ul>
           </div>
         </div>

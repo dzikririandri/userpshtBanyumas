@@ -10,7 +10,7 @@ const AlurPendaftaran = () => {
         {
             step: "2",
             title: "Pembayaran Administrasi",
-            description: "Lakukan pembayaran ke rekening cabang a.n. PSHT Cab Banyumas 00777877." 
+            description: "Lakukan pembayaran ke rekening cabang BRI : 007701148300505 A/N PSHT Cab Banyumas." 
         },
         {
             step: "3",
@@ -20,7 +20,7 @@ const AlurPendaftaran = () => {
         {
             step: "4",
             title: "Memasuki Group WhatsApp",
-            description: "Setelah verifikasi berhasil, link group WhatsApp akan dikirimkan melalui email."
+            description: "Setelah verifikasi berhasil, link group WhatsApp akan dikirimkan melalui email. Jika tidak mendapatkan balasan maka silahkan hubungi pengurus PSHT Banyumas"
         },
        
     ];
@@ -32,7 +32,7 @@ const AlurPendaftaran = () => {
             {/* Title */}
             <h1 className="text-4xl font-semibold mb-4 text-center">Alur Pendaftaran</h1>
             <p className="text-lg text-gray-700 mb-8 text-center w-full max-w-2xl mx-auto">
-                Ikuti langkah-langkah mudah berikut untuk menjadi anggota PSHT Cabang Banyumas.
+                Ikuti langkah-langkah mudah berikut untuk menjadi bagian dari PSHT Cabang Banyumas.
             </p>
 
             {/* Steps Section */}
