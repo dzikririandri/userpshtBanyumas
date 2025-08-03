@@ -9,6 +9,7 @@ import ukt from '../asset/image/9.jpg';
 import gambar from '../asset/image/14.jpg';
 import gambar2 from '../asset/image/14.jpg';
 import gambar1 from '../asset/image/Logo (4) 2.png';
+import gambarrev from '../asset/image/orgstruktur.jpg';
 
 const Galery = () => {
     const images = [
@@ -16,7 +17,7 @@ const Galery = () => {
         { src: ukt, title: "Ujian Kenaikan Tingkat", desc: "UKT Semester Ganjil 2023" },
         { src: gambar, title: "Acara Ceremonial", desc: "Pembukaan Latihan Gabungan 2023" },
         { src: gambar2, title: "Kejuaraan PSHT", desc: "Kejuaraan tingkat nasional 2023" },
-        { src: gambar1, title: "Pelantikan Warga Baru", desc: "Pelantikan warga tingkat 1 tahun 2023" },
+        { src: gambarrev, title: "Pelantikan Warga Baru", desc: "Pelantikan warga tingkat 1 tahun 2023" },
     ];
 
     const settings = {

@@ -7,6 +7,8 @@ import StrukturOrg from './pages/StrukturOrg';
 import Pendaftaran from './pages/Pendaftaran';
 import Berita from './pages/Berita';
 import LokasiLatihan from './pages/LokasiLthn';
+import ContactKami from './pages/ContactKami';
+import AdArt from './pages/AdArt';
 import {BrowserRouter as Router, Route, Routes} from 'react-router-dom';
 import DetailBerita from './pages/detailberita';
 import TentangKami from './pages/Tentangkami';
@@ -29,6 +31,8 @@ function App() {
         <Route path="/tentangkami" element={<TentangKami />} />
         <Route path="/sejarah" element={<Sejarah />} />
         <Route path="/galerykegiatan" element={<Galery />} />
+        <Route path="/adart" element={<AdArt />} />
+        <Route path='/contactkami' element={<ContactKami />} />
       </Routes>
     
       <Footer />
